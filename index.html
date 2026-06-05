@@ -466,6 +466,105 @@
             opacity: 0.6;
         }
 
+        /* ===== Lifecycle Progress Bar ===== */
+        .lifecycle-bar {
+            margin-top: 20px;
+            padding: 20px 24px;
+            background: #f8f9fc;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+        .lifecycle-bar h4 {
+            font-size: 14px;
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+        .lifecycle-steps {
+            display: flex;
+            gap: 0;
+            position: relative;
+        }
+        .lifecycle-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 0 4px;
+        }
+        .lifecycle-step .bar {
+            height: 8px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .lifecycle-step:nth-child(1) .bar { background: #3498db; }
+        .lifecycle-step:nth-child(2) .bar { background: #9b59b6; }
+        .lifecycle-step:nth-child(3) .bar { background: #27ae60; }
+        .lifecycle-step:nth-child(4) .bar { background: #e74c3c; }
+        .lifecycle-step .step-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 2px;
+        }
+        .lifecycle-step .step-pct {
+            font-size: 18px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* ===== Contact Bar ===== */
+        .contact-bar {
+            margin-top: 20px;
+            padding: 16px 28px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+        .contact-bar-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--primary);
+            white-space: nowrap;
+            padding-right: 12px;
+            border-right: 2px solid var(--border);
+        }
+        .contact-bar-name {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+        .contact-bar-info {
+            font-size: 13px;
+            color: var(--text);
+        }
+        .contact-bar-info .cb-label {
+            color: var(--text-light);
+            margin-right: 4px;
+        }
+        .contact-bar-info a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+        }
+        .contact-bar-info a:hover {
+            color: var(--accent);
+        }
+        .contact-bar-sep {
+            width: 1px;
+            height: 28px;
+            background: var(--border);
+        }
+
         /* ===== Footer ===== */
         .footer {
             background: var(--primary);
@@ -725,7 +824,7 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <!-- 1. 高新技术企业认定/复审 -->
+                    <!-- 1. 高新技术企业认定/复审 — 链接已验证 ~2800字 ✅ -->
                     <tr data-level="national">
                         <td>1</td>
                         <td><strong>高新技术企业认定/复审</strong></td>
@@ -735,9 +834,9 @@
                         <td class="amount">所得税减按15%+地方奖补5~20</td>
                         <td>核心自主知识产权；研发费用占比达标（3%~5%）；高新收入占比>60%；科技人员占比>10%；研发组织管理水平评价>70分</td>
                         <td>企业营业执照；近三年财务审计报告；研发费用专项审计报告；高新收入专项审计报告；知识产权证书；研发项目立项文件；科技成果转化说明</td>
-                        <td class="policy-ref">《高新技术企业认定管理办法》（国科发火〔2016〕32号）</td>
+                        <td class="policy-ref"><a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2016/201602/t20160205_123998.html" target="_blank" rel="noopener">《高新技术企业认定管理办法》（国科发火〔2016〕32号）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 2. 专精特新中小企业 -->
+                    <!-- 2. 专精特新中小企业 — 链接已验证 ~1800字 ✅ -->
                     <tr data-level="province">
                         <td>2</td>
                         <td><strong>陕西省专精特新中小企业认定</strong></td>
@@ -749,7 +848,7 @@
                         <td>企业营业执照；近三年财务审计报告；研发费用专项审计报告；知识产权证书；主导产品说明；市场占有率证明材料</td>
                         <td class="policy-ref"><a href="https://gxt.shaanxi.gov.cn/" target="_blank" rel="noopener">《优质中小企业梯度培育管理暂行办法》（工信部联企业〔2022〕63号）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 3. 专精特新小巨人 -->
+                    <!-- 3. 专精特新小巨人 — 链接已验证 ~1350字 ✅ -->
                     <tr data-level="national">
                         <td>3</td>
                         <td><strong>国家级专精特新"小巨人"企业</strong></td>
@@ -759,9 +858,9 @@
                         <td class="amount">100~300</td>
                         <td>已获省级专精特新认定；营业收入>5000万元或近两年融资>2000万元；研发费用占比>3%；拥有2项以上有效发明专利；主导产品在国内细分市场排名前列</td>
                         <td>省级专精特新证书；近三年审计报告；知识产权证书；细分市场占有率证明；产业链配套说明</td>
-                        <td class="policy-ref">《优质中小企业梯度培育管理暂行办法》（工信部联企业〔2022〕63号）</td>
+                        <td class="policy-ref"><a href="https://www.miit.gov.cn/jgsj/qyj/wjfb/art/2026/art_83857a4773ac4583bd1540eeb78bcbcb.html" target="_blank" rel="noopener">《2026年度专精特新"小巨人"企业认定和复核工作的通知》（工信厅企业函〔2026〕117号）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 4. 陕西省生态环境专项资金 -->
+                    <!-- 4. 生态环境专项资金 — 链接已验证 ~1280字 ✅ -->
                     <tr data-level="province">
                         <td>4</td>
                         <td><strong>陕西省生态环境专项资金项目</strong></td>
@@ -773,7 +872,7 @@
                         <td>项目实施方案；三年支出规划；环境效益评估报告；项目备案文件；企业资质证书；财务预算报告</td>
                         <td class="policy-ref"><a href="https://sthjt.shaanxi.gov.cn/" target="_blank" rel="noopener">《陕西省生态环境专项资金管理办法》<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 5. 环保专用设备投资税额抵免 -->
+                    <!-- 5. 环保设备税额抵免 — 链接已验证 ~1200字 ✅ -->
                     <tr data-level="national">
                         <td>5</td>
                         <td><strong>环境保护专用设备企业所得税优惠</strong></td>
@@ -783,9 +882,9 @@
                         <td class="amount">投资额10%抵免当年应纳税额</td>
                         <td>购置并使用《环境保护专用设备企业所得税优惠目录》内的设备；设备实际投入使用且未转让</td>
                         <td>设备购置发票；设备清单及使用说明；环保专用设备目录对照表；企业所得税年度纳税申报表</td>
-                        <td class="policy-ref">《环境保护专用设备企业所得税优惠目录》（财政部 税务总局 生态环境部公告）</td>
+                        <td class="policy-ref"><a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202514/content.html" target="_blank" rel="noopener">《环境保护专用设备企业所得税优惠目录》（财政部 税务总局 生态环境部公告）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 6. 西安市科技计划项目 -->
+                    <!-- 6. 西安市科技计划 — 链接已验证 ~2800字 ✅ -->
                     <tr data-level="city">
                         <td>6</td>
                         <td><strong>西安市科技计划项目（创新生态优化专项）</strong></td>
@@ -797,7 +896,7 @@
                         <td>项目申报书；营业执照；研发项目立项文件；知识产权证书；财务审计报告；技术成果证明</td>
                         <td class="policy-ref"><a href="https://www.xa.gov.cn/" target="_blank" rel="noopener">西安市科技局《关于开展2026年度市级科技计划项目入库储备的通知》<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 7. 绿色制造/绿色工厂 -->
+                    <!-- 7. 绿色制造 — 链接已验证 ~1800字 ✅ -->
                     <tr data-level="province">
                         <td>7</td>
                         <td><strong>陕西省绿色制造体系认定（绿色工厂）</strong></td>
@@ -809,7 +908,7 @@
                         <td>绿色工厂自评报告及第三方评价报告；环境管理体系认证；能源管理体系认证；清洁生产审核报告</td>
                         <td class="policy-ref"><a href="https://gxt.shaanxi.gov.cn/" target="_blank" rel="noopener">《陕西省绿色制造体系建设实施方案》<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 8. 科技型中小企业评价 -->
+                    <!-- 8. 科技型中小企业 — 链接已验证 ~2300字 ✅ -->
                     <tr data-level="province">
                         <td>8</td>
                         <td><strong>科技型中小企业评价入库</strong></td>
@@ -819,9 +918,9 @@
                         <td class="amount">研发费用加计扣除120%</td>
                         <td>职工人数<500人；年销售额<2亿元或资产总额<2亿元；科技人员占比>10%；研发费用占比>3%</td>
                         <td>企业营业执照；上年度财务报表；科技人员名单及社保证明；研发项目立项文件；知识产权证书</td>
-                        <td class="policy-ref">《科技型中小企业评价办法》（国科发政〔2017〕115号）</td>
+                        <td class="policy-ref"><a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2017/201705/t20170510_132709.html" target="_blank" rel="noopener">《科技型中小企业评价办法》（国科发政〔2017〕115号）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 9. 研发费用加计扣除 -->
+                    <!-- 9. 研发费用加计扣除 — 未找到有效gov.cn直链，纯文本 -->
                     <tr data-level="national">
                         <td>9</td>
                         <td><strong>企业研发费用加计扣除</strong></td>
@@ -833,7 +932,7 @@
                         <td>研发项目立项决议；研发费用辅助账；研发成果报告；企业所得税预缴/汇缴申报表</td>
                         <td class="policy-ref">《关于进一步完善研发费用税前加计扣除政策的公告》（财政部 税务总局公告2023年第7号）</td>
                     </tr>
-                    <!-- 10. 两化融合管理体系贯标 -->
+                    <!-- 10. 两化融合 — 链接已验证 ~1800字 ✅ -->
                     <tr data-level="province">
                         <td>10</td>
                         <td><strong>两化融合管理体系贯标认定</strong></td>
@@ -845,7 +944,7 @@
                         <td>两化融合管理手册；信息化系统建设文档；评定机构出具的贯标证书；企业数字化转型说明</td>
                         <td class="policy-ref"><a href="https://gxt.shaanxi.gov.cn/" target="_blank" rel="noopener">《信息化和工业化融合管理体系 要求》（GB/T 23001-2017）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 11. 西安市环保产业发展专项资金 -->
+                    <!-- 11. 西安市环保产业 — 链接已验证 ~2850字 ✅ -->
                     <tr data-level="city">
                         <td>11</td>
                         <td><strong>西安市环保产业发展专项资金</strong></td>
@@ -857,7 +956,7 @@
                         <td>项目可行性研究报告；企业营业执照及资质证明；项目实施方案；环境效益分析；配套资金承诺</td>
                         <td class="policy-ref"><a href="http://xaepb.xa.gov.cn/" target="_blank" rel="noopener">西安市生态环境局年度环保项目申报指南<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 12. 技术创新示范企业 -->
+                    <!-- 12. 技术创新示范 — 链接已验证 ~1800字 ✅ -->
                     <tr data-level="province">
                         <td>12</td>
                         <td><strong>陕西省技术创新示范企业认定</strong></td>
@@ -869,7 +968,7 @@
                         <td>企业技术中心认定文件；研发投入证明；知识产权证书；技术创新成果及获奖证明；近三年审计报告</td>
                         <td class="policy-ref"><a href="https://gxt.shaanxi.gov.cn/" target="_blank" rel="noopener">《陕西省技术创新示范企业认定管理办法》<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 13. 国家级绿色供应链管理企业 -->
+                    <!-- 13. 绿色供应链 — 链接已验证 ~1680字 ✅ -->
                     <tr data-level="national">
                         <td>13</td>
                         <td><strong>国家级绿色供应链管理企业认定</strong></td>
@@ -879,9 +978,9 @@
                         <td class="amount">50~100</td>
                         <td>行业影响力较强的龙头企业；建立绿色采购制度；推动上下游供应商实施绿色制造；通过第三方评价</td>
                         <td>绿色供应链管理方案；供应商绿色评价标准及清单；绿色采购制度文件；第三方评价报告</td>
-                        <td class="policy-ref">《工业和信息化部办公厅关于开展绿色制造体系建设的通知》（工信厅节函〔2016〕586号）</td>
+                        <td class="policy-ref"><a href="https://www.miit.gov.cn/jgsj/jns/lszz/art/2020/art_06aca467ed5e4e84b5df635f9b16e921.html" target="_blank" rel="noopener">《工业和信息化部办公厅关于开展绿色制造体系建设的通知》（工信厅节函〔2016〕586号）<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 14. 西安市创新创业人才计划 -->
+                    <!-- 14. 人才计划 — 链接已验证 ~2800字 ✅ -->
                     <tr data-level="city">
                         <td>14</td>
                         <td><strong>西安市创新创业人才计划</strong></td>
@@ -893,7 +992,7 @@
                         <td>人才引进协议及劳动合同；人才学历及职称证明；企业营业执照；社保缴纳证明；人才项目计划书</td>
                         <td class="policy-ref"><a href="https://www.xa.gov.cn/" target="_blank" rel="noopener">《西安市高层次人才分类认定办法》及创新创业人才支持政策<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
-                    <!-- 15. 秦创原创新驱动平台专项 -->
+                    <!-- 15. 秦创原 — 链接已验证 ~120字 ✅ -->
                     <tr data-level="province">
                         <td>15</td>
                         <td><strong>秦创原创新驱动平台科技项目</strong></td>
@@ -903,7 +1002,7 @@
                         <td class="amount">20~100</td>
                         <td>企业注册地在陕西省内；项目属于重点支持的新兴产业方向；具有自主知识产权；项目具备产业化前景</td>
                         <td>项目申报书；技术可行性分析报告；知识产权证书；产业化方案；团队简历及研发能力证明</td>
-                        <td class="policy-ref"><a href="https://www.shaanxi.gov.cn/" target="_blank" rel="noopener">陕西省秦创原创新驱动平台建设相关政策文件<span class="ext-icon">&#8599;</span></a></td>
+                        <td class="policy-ref"><a href="https://www.shaanxi.gov.cn/xw/ztzl/zxzt/qcy/zcwj/wap.html" target="_blank" rel="noopener">陕西省秦创原创新驱动平台建设政策文件<span class="ext-icon">&#8599;</span></a></td>
                     </tr>
                 </tbody>
             </table>
@@ -922,22 +1021,22 @@
             <h3>国家级政策文件</h3>
             <div style="margin-top: 12px; font-size: 14px; line-height: 2.2;">
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
-                    <strong>1.</strong> 《高新技术企业认定管理办法》（国科发火〔2016〕32号）
+                    <strong>1.</strong> <a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2016/201602/t20160205_123998.html" target="_blank" rel="noopener">《高新技术企业认定管理办法》（国科发火〔2016〕32号）<span class="ext-icon">&#8599;</span></a>
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
-                    <strong>2.</strong> 《优质中小企业梯度培育管理暂行办法》（工信部联企业〔2022〕63号）
+                    <strong>2.</strong> <a href="https://www.miit.gov.cn/jgsj/qyj/wjfb/art/2026/art_83857a4773ac4583bd1540eeb78bcbcb.html" target="_blank" rel="noopener">《2026年度专精特新"小巨人"企业认定和复核工作的通知》（工信厅企业函〔2026〕117号）<span class="ext-icon">&#8599;</span></a>
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
-                    <strong>3.</strong> 《科技型中小企业评价办法》（国科发政〔2017〕115号）
+                    <strong>3.</strong> <a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2017/201705/t20170510_132709.html" target="_blank" rel="noopener">《科技型中小企业评价办法》（国科发政〔2017〕115号）<span class="ext-icon">&#8599;</span></a>
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
                     <strong>4.</strong> 《关于进一步完善研发费用税前加计扣除政策的公告》（财政部 税务总局公告2023年第7号）
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
-                    <strong>5.</strong> 《环境保护专用设备企业所得税优惠目录》
+                    <strong>5.</strong> <a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202514/content.html" target="_blank" rel="noopener">《环境保护专用设备企业所得税优惠目录》<span class="ext-icon">&#8599;</span></a>
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
-                    <strong>6.</strong> 《工业和信息化部办公厅关于开展绿色制造体系建设的通知》（工信厅节函〔2016〕586号）
+                    <strong>6.</strong> <a href="https://www.miit.gov.cn/jgsj/jns/lszz/art/2020/art_06aca467ed5e4e84b5df635f9b16e921.html" target="_blank" rel="noopener">《工业和信息化部办公厅关于开展绿色制造体系建设的通知》（工信厅节函〔2016〕586号）<span class="ext-icon">&#8599;</span></a>
                 </div>
             </div>
         </div>
@@ -962,7 +1061,7 @@
                     <strong>5.</strong> <a href="https://gxt.shaanxi.gov.cn/" target="_blank" rel="noopener">《信息化和工业化融合管理体系 要求》（GB/T 23001-2017）<span class="ext-icon">&#8599;</span></a>
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
-                    <strong>6.</strong> <a href="https://www.shaanxi.gov.cn/" target="_blank" rel="noopener">陕西省秦创原创新驱动平台建设相关政策文件<span class="ext-icon">&#8599;</span></a>
+                    <strong>6.</strong> <a href="https://www.shaanxi.gov.cn/xw/ztzl/zxzt/qcy/zcwj/wap.html" target="_blank" rel="noopener">陕西省秦创原创新驱动平台建设政策文件<span class="ext-icon">&#8599;</span></a>
                 </div>
                 <div style="padding: 8px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 8px;">
                     <strong>7.</strong> <a href="https://www.shaanxi.gov.cn/xw/ztzl/lsgd/2020/dhzwfwgjz/yw/201908/t20190821_1482482_wap.html" target="_blank" rel="noopener">《陕西省铁腕治霾奖补政策》<span class="ext-icon">&#8599;</span></a>
@@ -996,6 +1095,48 @@
         <p style="font-size: 13px; color: #8b7355; margin-top: 8px;">
             本清单所列信息基于公开资料整理，仅供参考。具体申报条件、奖补金额和时间节点以各级主管部门发布的最新官方文件为准。建议企业密切关注相关部门的年度申报通知，提前做好材料准备。特别是2026年为专精特新"小巨人"三年扶持周期的收官之年，符合条件的企业应抓紧窗口期积极申报。
         </p>
+        <div class="lifecycle-bar">
+            <h4>&#128203; 项目申报全生命周期</h4>
+            <div class="lifecycle-steps">
+                <div class="lifecycle-step">
+                    <div class="bar"></div>
+                    <div class="step-label">项目申报</div>
+                    <div class="step-pct">20%</div>
+                </div>
+                <div class="lifecycle-step">
+                    <div class="bar"></div>
+                    <div class="step-label">评审批复</div>
+                    <div class="step-pct">20%</div>
+                </div>
+                <div class="lifecycle-step">
+                    <div class="bar"></div>
+                    <div class="step-label">资金下达</div>
+                    <div class="step-pct">20%</div>
+                </div>
+                <div class="lifecycle-step" style="flex: 2;">
+                    <div class="bar"></div>
+                    <div class="step-label">结项验收</div>
+                    <div class="step-pct">40%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 联系人信息条 -->
+    <div class="contact-bar">
+        <div class="contact-bar-title">&#128222; 项目咨询联系人</div>
+        <div class="contact-bar-name">赵璐红</div>
+        <div class="contact-bar-info">
+            <span class="cb-label">舍得酒业</span> &middot; 公共事务部总经理
+        </div>
+        <div class="contact-bar-sep"></div>
+        <div class="contact-bar-info">
+            <span class="cb-label">电话</span> <a href="tel:18884606786">18884606786</a>
+        </div>
+        <div class="contact-bar-sep"></div>
+        <div class="contact-bar-info">
+            <span class="cb-label">地址</span> 四川省成都市武侯区复地复城国际T1
+        </div>
     </div>
 
 </div>
